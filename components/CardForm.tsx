@@ -755,7 +755,7 @@ export default function CardForm({ onBack }: CardFormProps) {
                           border: "2px solid rgba(253,196,4,0.25)",
                           display: "flex", alignItems: "center", justifyContent: "center",
                         }}>
-                          <UploadIcon className="w-6 h-6" style={{ color: "#FDC404" }} />
+                          <UploadIcon className="w-6 h-6 text-hh-gold" />
                         </div>
                         <div>
                           <p style={{ color: "rgba(255,255,255,0.8)", fontWeight: 600, marginBottom: "0.25rem" }}>
